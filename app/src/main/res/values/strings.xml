@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">ZipPaper</string>
+    <string name="live_wallpaper_description">জিপ ফাইলের HTML, CSS, JS এবং SVG কোড থেকে তৈরি লাইভ ওয়ালপেপার</string>
+
+    <!-- Navigation & Headers -->
+    <string name="studio_subtitle">ZIP কোড থেকে লাইভ ও স্ট্যাটিক ওয়ালপেপার</string>
+    <string name="tab_library">লাইব্রেরি</string>
+    <string name="tab_guide">গাইড ও টেমপ্লেট</string>
+
+    <!-- Upload & Hero -->
+    <string name="hero_badge">অফলাইন স্যান্ডবক্স ইঞ্জিন</string>
+    <string name="hero_title">আপনার ZIP কোডকে মোবাইলের ওয়ালপেপার বানান</string>
+    <string name="hero_desc">HTML, CSS, JS বা SVG কোড যুক্ত যেকোনো .zip ফাইল আপলোড করুন, লাইভ প্রিভিউ দেখুন, কোড এডিট করুন এবং এক ট্যাপে ওয়ালপেপার সেট করুন।</string>
+    <string name="action_upload_zip">ZIP ফাইল আপলোড করুন</string>
+    <string name="action_create_code">নতুন কোড লিখুন</string>
+    <string name="action_export_sample">স্যাম্পল ZIP সেভ করুন</string>
+
+    <!-- Library -->
+    <string name="section_my_packages">আপনার ওয়ালপেপার প্যাকেজ</string>
+    <string name="count_packages_format">%dটি প্যাকেজ</string>
+    <string name="badge_active_live">সক্রিয় লাইভ</string>
+    <string name="badge_built_in">নমুনা</string>
+    <string name="badge_uploaded">আপলোডেড</string>
+    <string name="files_count_format">%d ফাইল</string>
+    <string name="empty_library_title">কোনো ওয়ালপেপার প্যাকেজ নেই</string>
+    <string name="empty_library_desc">উপরের বাটনে ট্যাপ করে একটি .zip ফাইল আপলোড করুন অথবা নতুন HTML/CSS/JS কোড তৈরি করুন।</string>
+
+    <!-- Preview & Apply -->
+    <string name="preview_title">ওয়ালপেপার প্রিভিউ</string>
+    <string name="action_set_live">লাইভ ওয়ালপেপার</string>
+    <string name="action_set_static">স্ট্যাটিক সেট</string>
+    <string name="action_edit_code">কোড এডিট</string>
+    <string name="action_reload">রিলোড</string>
+    <string name="action_toggle_overlay">লক স্ক্রিন ঘড়ি</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_back">ফিরে যান</string>
+
+    <!-- Static Wallpaper Target Sheet -->
+    <string name="sheet_static_title">কোথায় ওয়ালপেপার সেট করবেন?</string>
+    <string name="sheet_static_subtitle">বর্তমান ফ্রেমটি হাই-রেজোলিউশন ছবি হিসেবে সেট হবে</string>
+    <string name="target_home">হোম স্ক্রিন</string>
+    <string name="target_lock">লক স্ক্রিন</string>
+    <string name="target_both">হোম এবং লক উভয় স্ক্রিন</string>
+
+    <!-- Live Wallpaper Info -->
+    <string name="live_set_launched">লাইভ ওয়ালপেপার প্রিভিউ খোলা হয়েছে — সেট করতে সিস্টেম বাটনে ট্যাপ করুন</string>
+    <string name="live_set_error">সিস্টেম লাইভ ওয়ালপেপার পিকার খোলা যায়নি</string>
+    <string name="static_set_success">ওয়ালপেপার সফলভাবে সেট হয়েছে!</string>
+    <string name="static_set_error">ওয়ালপেপার সেট করতে সমস্যা হয়েছে: %s</string>
+
+    <!-- Code Editor -->
+    <string name="editor_title">কোড এডিটর</string>
+    <string name="action_save_code">সংরক্ষণ ও রিলোড</string>
+    <string name="code_saved_msg">কোড সংরক্ষণ হয়েছে এবং প্রিভিউ আপডেট হয়েছে</string>
+    <string name="new_package_dialog_title">নতুন কোড ওয়ালপেপার তৈরি</string>
+    <string name="new_package_name_label">ওয়ালপেপারের নাম</string>
+    <string name="new_package_name_placeholder">যেমন: আমার নিয়ন ঘড়ি</string>
+    <string name="action_create">তৈরি করুন</string>
+    <string name="action_cancel">বাতিল</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_dialog_title">প্যাকেজ মুছে ফেলবেন?</string>
+    <string name="delete_dialog_desc">এই ওয়ালপেপার প্যাকেজ এবং এর এক্সট্রাক্ট করা ফাইলগুলো ডিভাইস থেকে স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="action_confirm_delete">হ্যাঁ, মুছুন</string>
+
+    <!-- Guide Tab -->
+    <string name="guide_title">কীভাবে আপনার ZIP তৈরি করবেন</string>
+    <string name="guide_step_1_title">১. কোড ফাইল সাজান</string>
+    <string name="guide_step_1_desc">একটি ফোল্ডারে index.html (সাথে style.css, script.js, ছবি বা .svg) রাখুন। শুধু .svg বা .js/.css ফাইল থাকলেও অ্যাপ স্বয়ংক্রিয়ভাবে তা রেন্ডার করবে।</string>
+    <string name="guide_step_2_title">২. ZIP তৈরি ও আপলোড করুন</string>
+    <string name="guide_step_2_desc">ফাইলগুলোকে .zip করে উপরের "ZIP ফাইল আপলোড করুন" বাটন দিয়ে সিলেক্ট করুন। কোনো স্টোরেজ পারমিশন লাগবে না।</string>
+    <string name="guide_step_3_title">৩. লাইভ বা স্ট্যাটিক সেট করুন</string>
+    <string name="guide_step_3_desc">অ্যানিমেটেড কোডের জন্য "লাইভ ওয়ালপেপার" এবং স্থির ডিজাইনের জন্য "স্ট্যাটিক সেট" ব্যবহার করুন।</string>
+    <string name="guide_security_title">নিরাপত্তা ও অফলাইন স্যান্ডবক্স</string>
+    <string name="guide_security_desc">আপনার জিপ কোড সম্পূর্ণ অফলাইনে একটি নিরাপদ স্যান্ডবক্সে চলে। কোনো বাইরের ইন্টারনেট অ্যাক্সেস বা ঝুঁকিপূর্ণ বাইনারি ফাইল (.dex/.jar/.so) অনুমোদিত নয়।</string>
+    <string name="guide_sample_title">রেডিমেড স্যাম্পল ZIP ডাউনলোড</string>
+    <string name="guide_sample_desc">ZIP ফরম্যাট বুঝতে একটি কাজের নমুনা ZIP আপনার ডিভাইসে সেভ করে দেখতে পারেন অথবা এডিট করে আবার আপলোড করতে পারেন।</string>
+    <string name="export_success_msg">স্যাম্পল ZIP সফলভাবে সেভ হয়েছে!</string>
+    <string name="export_error_msg">ZIP সেভ করতে ব্যর্থ হয়েছে</string>
+
+    <!-- Status Messages -->
+    <string name="import_success_msg">"%s" সফলভাবে ইম্পোর্ট হয়েছে!</string>
+    <string name="import_error_generic">ZIP ফাইল প্রসেস করা যায়নি: %s</string>
+    <string name="importing_zip_label">ZIP এক্সট্রাক্ট ও যাচাই করা হচ্ছে...</string>
+    <string name="applying_wallpaper_label">ওয়ালপেপার তৈরি ও সেট করা হচ্ছে...</string>
+    <string name="cd_hero_banner">ওয়ালপেপার স্টুডিও ব্যানার</string>
+</resources>

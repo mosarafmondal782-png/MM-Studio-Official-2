@@ -1,0 +1,6 @@
+{
+  "name": "ZipPaper",
+  "description": "Upload ZIP files with HTML, CSS, JS, or SVG code to preview, edit, and set live or static mobile wallpapers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
